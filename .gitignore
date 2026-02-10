@@ -1,0 +1,66 @@
+# ======================
+# Go build & binaries
+# ======================
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.out
+*.test
+
+# migrate binary
+migrate.exe
+
+# ======================
+# Go workspace & modules
+# ======================
+/vendor/
+go.work
+go.work.sum
+
+# ======================
+# Environment
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Runtime data
+# ======================
+/tmp/
+/storage/
+/uploads/
+*.log
+
+# ======================
+# Database / migration runtime
+# ======================
+database/*.db
+database/*.sqlite
+
+# ======================
+# IDE / Editor
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# OS junk
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Test & coverage
+# ======================
+coverage.out
+coverage.html
+
+# ======================
+# Docker
+# ======================
+docker-data/
