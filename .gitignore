@@ -64,3 +64,5 @@ coverage.html
 # Docker
 # ======================
 docker-data/
+README.md
+STRUCTURE_ANALYSIS.md

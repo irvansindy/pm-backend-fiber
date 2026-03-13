@@ -1,0 +1,14 @@
+.git
+.gitignore
+.env
+.env.local
+.DS_Store
+node_modules
+bin/
+coverage.out
+*.log
+.idea
+.vscode
+*.swp
+*.swo
+*~
